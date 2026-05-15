@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <script>
+            // Perimeter Calculator Project
+
+// 1. Square: Perimeter = 4 * side
+function calculateSquarePerimeter(side) {
+    return 4 * side;
+}
+
+// 2. Rectangle: Perimeter = 2 * (length + width)
+function calculateRectanglePerimeter(length, width) {
+    return 2 * (length + width);
+}
+
+// 3. Circle: Perimeter (Circumference) = 2 * PI * radius
+function calculateCirclePerimeter(radius) {
+    return 2 * Math.PI * radius;
+}
+
+// --- Testing the functions ---
+let side = 5;
+let length = 10;
+let width = 4;
+let radius = 7;
+
+console.log("Square Perimeter (side 5):", calculateSquarePerimeter(side)); 
+// Output: 20
+console.log("Rectangle Perimeter (10x4):", calculateRectanglePerimeter(length, width)); 
+// Output: 28
+console.log("Circle Perimeter (radius 7):", calculateCirclePerimeter(radius).toFixed(2)); 
+// Output: 43.98
+document.write("Square Perimeter (side 5): " + calculateSquarePerimeter(side) + "<br>");
+document.write("Rectangle Perimeter (10x4): " + calculateRectanglePerimeter(length, width) + "<br>");
+document.write("Circle Perimeter (radius 7): " + calculateCirclePerimeter(radius).toFixed(2));
+
+
+        </script>
+    </body>
+</html>
